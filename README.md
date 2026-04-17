@@ -1,5 +1,18 @@
 # Superpowers
 
+## West AI Labs Distribution
+
+This is the West AI Labs fork of [obra/superpowers](https://github.com/obra/superpowers).
+It extends the base framework with an enterprise-grade change workflow skill aligned to West AI Labs engineering standards.
+
+**Custom Skills Added:**
+- `enterprise-change-workflow` — SOPs for all code changes across Nebulus and Forge projects
+
+**Upstream:** https://github.com/obra/superpowers
+Sync upstream updates with: `git fetch upstream && git merge upstream/main`
+
+---
+
 Superpowers is a complete software development workflow for your coding agents, built on top of a set of composable "skills" and some initial instructions that make sure your agent uses them.
 
 ## How it works
